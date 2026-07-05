@@ -1,4 +1,4 @@
-# Team 2 CV Competition Notebook
+# CV Competition Notebook
 
 This workspace contains a single Jupyter notebook, `team-2-cv-competition Notebook.ipynb`, that builds a store analytics pipeline on top of YOLO tracking.
 
